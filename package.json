@@ -1,0 +1,22 @@
+{
+  "name": "config-audit-api",
+  "version": "1.0.0",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --env-file=.env src/server.js",
+    "test": "jest --verbose",
+    "check-env": "node scripts/check-env-example.js"
+  },
+  "keywords": ["config", "audit", "api"],
+  "author": "",
+  "license": "ISC",
+  "description": "Config Audit API - demonstrating production-ready configuration boundary",
+  "dependencies": {
+    "express": "^5.2.1",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "jest": "^30.4.2"
+  }
+}
